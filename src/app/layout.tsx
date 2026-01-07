@@ -1,0 +1,35 @@
+import type { Metadata } from "next";
+import { Inter, Instrument_Serif } from "next/font/google";
+import "./globals.css";
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
+
+const instrumentSerif = Instrument_Serif({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-instrument",
+});
+
+export const metadata: Metadata = {
+  title: "Elastic Habits",
+  description: "Guilt-free habit continuity.",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body
+        className={`${inter.variable} ${instrumentSerif.variable} antialiased bg-[#FAFAFA] text-[#1F2933]`}
+      >
+        {children}
+      </body>
+    </html>
+  );
+}
