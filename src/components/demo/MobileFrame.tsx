@@ -1,6 +1,7 @@
 'use client';
 
 import { ReactNode } from 'react';
+import ChatWidget from '../chat/ChatWidget';
 
 export default function MobileFrame({ children }: { children: ReactNode }) {
     return (
@@ -23,6 +24,8 @@ export default function MobileFrame({ children }: { children: ReactNode }) {
 
                 {/* Home Indicator */}
                 <div className="absolute bottom-1 left-1/2 -translate-x-1/2 w-32 h-1 bg-foreground-muted/20 rounded-full mb-2 z-20"></div>
+
+                <ChatWidget />
             </div>
         </div>
     );
